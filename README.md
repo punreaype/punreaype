@@ -51,8 +51,6 @@
 | Project | Stack | Description |
 | :--- | :--- | :--- |
 | **[buy_sell_stop_ea](https://github.com/punreaype/buy_sell_stop_ea)** | `MQL5` `MT5` `CCanvas` | High-speed XAUUSD M1 Buy/Sell Stop scalping EA with commission-true profit lock, trailing runner, 7-day session analytics, and an Obsidian Glass on-chart dashboard. |
-| **Your Flutter Project** *(optional — edit or remove)* | `Flutter` `Dart` | Short 1-line description of your favorite mobile/full-stack app. |
-
 ---
 
 ### GitHub Analytics
@@ -77,13 +75,13 @@
 <a href="https://github.com/punreaype">
   <img src="https://img.shields.io/badge/GitHub-punreaype-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="mailto:YOUR_EMAIL@example.com">
+<a href="mailto:punreaype0@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://t.me/YOUR_TELEGRAM">
+<a href="https://t.me/pepunreay">
   <img src="https://img.shields.io/badge/Telegram-Message-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in//punreay-pe">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
